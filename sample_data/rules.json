@@ -1,0 +1,10 @@
+{
+  "blacklisted_ips": ["10.0.0.66", "192.168.1.250"],
+  "blocked_sni_substrings": ["youtube.com", "doubleclick.net", "googlevideo.com"],
+  "throttle_drop_threshold_packets": 500,
+  "throttle_with_delay": false,
+  "throttle_delay_ms": 2,
+  "flow_idle_timeout_us": 120000000,
+  "flow_eviction_check_interval": 4096,
+  "enable_logging": false
+}
